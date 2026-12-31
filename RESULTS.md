@@ -63,7 +63,7 @@ resolve, so c7 gives no quality ranking.
 
 One or two runs per setup, one repository in c9, Python tasks only in c8 and c9. Scores of different suites do not compare. Nano's
 c9 run 1 shared the machine with the Opus run, so its time may be high. Opus is a reference point, not part of the local ranking.
-Runs had no network access except to their own model. The suites for c1 to c7 were public from 2026-12-28 to 2026-12-31 and those
+Runs had no network access except to their own model. The suites for c1 to c7 were public from about 2026-12-28 to 2026-12-31 and those
 for c8 and c9 briefly on 2026-12-31, hidden tests and solutions included, so a model trained on later data could know them. The
 real-repository tasks also come from public projects, whose fixes are public.
 
